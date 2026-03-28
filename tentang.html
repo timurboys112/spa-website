@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Kami | Sang Hyang Spa Maison</title>
+  <link rel="icon" href="assets/img/logo web.png" />
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            primary: '#7e5bef',
+            accent: '#c084fc',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+  </style>
+</head>
+<body class="bg-white text-gray-800 dark:bg-gray-900 dark:text-white transition-colors duration-300">
+
+<!-- Navbar -->
+<header class="w-full shadow-sm sticky top-0 z-50 bg-white dark:bg-gray-900">
+  <div class="max-w-6xl mx-auto flex justify-between items-center px-4 py-3">
+    <a href="index.html" class="flex items-center space-x-2">
+      <img src="img/logo web.png" alt="Logo" class="h-8" />
+      <span class="font-semibold text-lg">Sang Hyang Spa Maison</span>
+    </a>
+    <div class="flex items-center space-x-4">
+      <nav class="hidden md:flex items-center space-x-6">
+        <a href="index.html" class="hover:text-primary">Beranda</a>
+        <a href="layanan.html" class="hover:text-primary">Layanan</a>
+        <a href="tentang.html" class="text-primary font-semibold">Tentang</a>
+        <a href="kontak.html" class="hover:text-primary">Kontak</a>
+      </nav>
+      <!-- Dark mode toggle -->
+      <button id="toggle-dark" class="text-primary dark:text-white">
+        <i data-lucide="moon-star" class="w-5 h-5"></i>
+      </button>
+      <!-- Hamburger -->
+      <button id="menu-toggle" class="md:hidden text-primary dark:text-white focus:outline-none">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+  </div>
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="md:hidden px-4 pb-4 hidden">
+    <a href="index.html" class="block py-2 hover:text-primary">Beranda</a>
+    <a href="layanan.html" class="block py-2 hover:text-primary">Layanan</a>
+    <a href="tentang.html" class="block py-2 text-primary font-semibold">Tentang</a>
+    <a href="kontak.html" class="block py-2 hover:text-primary">Kontak</a>
+  </div>
+</header>
+
+<!-- Area Layanan -->
+<section class="py-16 px-6 max-w-6xl mx-auto" data-aos="fade-up">
+  <h2 class="text-2xl font-serif font-semibold text-primary mb-6 text-center">Cakupan Layanan Kami</h2>
+  <p class="text-center max-w-2xl mx-auto text-gray-700 dark:text-gray-300 mb-8">
+    Sang Hyang Spa Maison hadir langsung ke lokasi Anda dengan membawa semua perlengkapan terapi. Kami melayani berbagai kawasan strategis di Bali, khususnya:
+    <strong>Denpasar, Kuta, Seminyak, Canggu,</strong> dan <strong>Legian</strong>.
+  </p>
+  <div class="grid md:grid-cols-2 gap-6">
+    <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow text-center">
+      <img src="img/area.jpeg" alt="Area Denpasar" class="w-full h-40 object-cover rounded mb-4" />
+      <h3 class="font-semibold mb-2">Layanan Area Denpasar & Sekitarnya</h3>
+      <p class="text-sm text-gray-600 dark:text-gray-300">
+        Tersedia untuk rumah pribadi, guesthouse, maupun villa. Cocok untuk relaksasi harian ataupun sesi rutin.
+        Terapis kami akan datang membawa perlengkapan lengkap seperti minyak esensial, handuk, dan alas terapi.
+        Pemesanan bisa dilakukan minimal 2 jam sebelum waktu yang diinginkan.
+      </p>
+    </div>
+    <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow text-center">
+      <img src="img/canggu.jpeg" alt="Area Canggu" class="w-full h-40 object-cover rounded mb-4" />
+      <h3 class="font-semibold mb-2">Layanan Area Canggu, Kuta, Seminyak & Legian</h3>
+      <p class="text-sm text-gray-600 dark:text-gray-300">
+        Ideal untuk Anda yang menginap di villa maupun hotel di kawasan Canggu, Kuta, Seminyak, dan Legian.
+        Nikmati pengalaman spa tanpa harus meninggalkan kenyamanan tempat Anda.
+        Semua layanan dapat dipesan melalui WhatsApp dan tersedia promo khusus untuk pemesanan rutin.
+      </p>
+    </div>
+  </div>
+  <p class="text-xs text-center text-gray-500 dark:text-gray-400 mt-6">
+    *Untuk layanan di luar area tersebut, silakan hubungi kami terlebih dahulu. Biaya tambahan berlaku untuk pemesanan setelah pukul 21.00 WITA.
+  </p>
+</section>
+
+<!-- Visi Misi -->
+<section class="bg-gray-100 dark:bg-gray-800 py-16 px-6">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10" data-aos="fade-up">
+    <div class="bg-white dark:bg-gray-900 p-6 rounded-lg shadow">
+      <h3 class="text-xl font-semibold mb-2">Visi</h3>
+      <p class="text-gray-700 dark:text-gray-300">Menjadi pilihan utama spa home service yang mengedepankan kenyamanan, kualitas, dan keintiman pengalaman spiritual melalui perawatan tubuh.</p>
+    </div>
+    <div class="bg-white dark:bg-gray-900 p-6 rounded-lg shadow">
+      <h3 class="text-xl font-semibold mb-2">Misi</h3>
+      <p class="text-gray-700 dark:text-gray-300">Menghadirkan layanan spa yang menyentuh aspek fisik dan emosional dengan terapis berpengalaman, produk alami, dan nilai-nilai kehangatan khas Bali.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Nilai Inti -->
+<section class="py-16 px-6 max-w-6xl mx-auto" data-aos="fade-up">
+  <h2 class="text-2xl font-serif font-semibold text-primary mb-6 text-center">Nilai-Nilai Inti</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow">
+      <h3 class="font-semibold text-lg mb-2">Ketulusan</h3>
+      <p class="text-gray-700 dark:text-gray-300">Kami percaya bahwa pelayanan terbaik lahir dari hati yang tulus.</p>
+    </div>
+    <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow">
+      <h3 class="font-semibold text-lg mb-2">Kualitas</h3>
+      <p class="text-gray-700 dark:text-gray-300">Kami mengutamakan kualitas dalam setiap terapi yang kami berikan.</p>
+    </div>
+    <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow">
+      <h3 class="font-semibold text-lg mb-2">Harmoni</h3>
+      <p class="text-gray-700 dark:text-gray-300">Kami membawa harmoni dan keseimbangan ke dalam tubuh dan jiwa Anda.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Filosofi Perawatan -->
+<section class="bg-gray-100 dark:bg-gray-800 py-16 px-6" data-aos="fade-up">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-2xl font-serif font-semibold text-primary mb-4">Filosofi Perawatan Kami</h2>
+    <p class="text-gray-700 dark:text-gray-300">
+      Kami percaya bahwa setiap orang berhak mendapatkan perawatan penuh kasih. Dengan menyatukan metode tradisional Bali dan pendekatan modern, kami menciptakan pengalaman holistik yang menenangkan tubuh, menjernihkan pikiran, dan menyegarkan jiwa.
+    </p>
+  </div>
+</section>
+
+<!-- Floating CTA -->
+<a href="layanan.html" class="fixed bottom-5 right-5 z-50 bg-primary text-white px-5 py-3 rounded-full shadow-lg hover:bg-accent transition duration-300">
+  <i data-lucide="sparkles" class="w-4 h-4 inline-block mr-2"></i> Lihat Layanan
+</a>
+
+<!-- Footer -->
+<footer class="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700 py-6 text-center">
+  <p class="text-sm text-gray-600 dark:text-gray-400">&copy; 2025 Sang Hyang Spa Maison. All rights reserved.</p>
+</footer>
+
+<!-- Script -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+
+  // Toggle dark mode with localStorage
+  const toggle = document.getElementById('toggle-dark');
+  toggle.addEventListener('click', () => {
+    document.documentElement.classList.toggle('dark');
+    if (document.documentElement.classList.contains('dark')) {
+      localStorage.setItem('theme', 'dark');
+    } else {
+      localStorage.setItem('theme', 'light');
+    }
+  });
+
+  // Set dark mode on page load
+  if (localStorage.getItem('theme') === 'dark') {
+    document.documentElement.classList.add('dark');
+  }
+
+  // Mobile menu toggle
+  document.getElementById('menu-toggle').addEventListener('click', () => {
+    document.getElementById('mobile-menu').classList.toggle('hidden');
+  });
+
+  lucide.createIcons();
+</script>
+</body>
+</html>

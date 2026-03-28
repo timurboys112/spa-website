@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sang-hyang-spa-maison.vercel.app/sitemap.xml

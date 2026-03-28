@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak | Sang Hyang Spa Maison</title>
+  <link rel="icon" type="image/png" href="assets/img/logo web.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#7e5bef',
+            accent: '#c084fc',
+            ivory: '#fffdf6',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-white text-gray-800 dark:bg-gray-900 dark:text-white font-sans transition">
+
+<!-- Navbar -->
+<header class="bg-white dark:bg-gray-800 shadow sticky top-0 z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <a href="index.html" class="flex items-center gap-2">
+      <img src="img/logo web.png" alt="Logo" class="h-10 w-auto" />
+      <span class="text-xl font-semibold">Sang Hyang Spa Maison</span>
+    </a>
+    <div class="md:hidden flex items-center gap-3">
+      <button id="dark-toggle" class="text-primary"><i data-lucide="moon"></i></button>
+      <button id="menu-btn" class="text-primary"><i data-lucide="menu"></i></button>
+    </div>
+    <nav id="nav-menu" class="hidden md:flex gap-6 items-center text-sm">
+      <a href="index.html" class="hover:text-primary">Beranda</a>
+      <a href="layanan.html" class="hover:text-primary">Layanan</a>
+      <a href="tentang.html" class="hover:text-primary">Tentang</a>
+      <a href="kontak.html" class="text-primary font-semibold">Kontak</a>
+      <button id="dark-toggle-desktop" class="text-primary hidden md:block"><i data-lucide="moon"></i></button>
+    </nav>
+  </div>
+  <!-- Mobile nav -->
+  <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+    <a href="index.html" class="block py-2 hover:text-primary">Beranda</a>
+    <a href="layanan.html" class="block py-2 hover:text-primary">Layanan</a>
+    <a href="tentang.html" class="block py-2 hover:text-primary">Tentang</a>
+    <a href="kontak.html" class="block py-2 text-primary font-semibold">Kontak</a>
+  </div>
+</header>
+
+<!-- Konten -->
+<main class="max-w-4xl mx-auto px-4 py-12">
+  <h1 class="text-3xl font-serif font-semibold text-center mb-6 text-primary">Hubungi Kami</h1>
+
+  <!-- Sosial Media -->
+  <div class="grid sm:grid-cols-2 gap-6 mb-10">
+    <div class="bg-white dark:bg-gray-800 shadow rounded-lg p-6 flex items-center gap-4">
+      <i data-lucide="phone" class="w-6 h-6 text-accent"></i>
+      <a href="https://wa.me/6287803415729?text=Halo%20Anindya,%20saya%20melihat%20demo%20website%20Spa%20Anda..." target="_blank" class="text-sm">
+        <strong>WhatsApp:</strong> +62 878-0341-5729
+      </a>
+    </div>
+    <div class="bg-white dark:bg-gray-800 shadow rounded-lg p-6 flex items-center gap-4">
+      <i data-lucide="instagram" class="w-6 h-6 text-accent"></i>
+      <a href="https://instagram.com/sanghyangspa" target="_blank" class="text-sm">
+        <strong>Instagram:</strong> @sanghyangspa
+      </a>
+    </div>
+    <div class="bg-white dark:bg-gray-800 shadow rounded-lg p-6 flex items-center gap-4">
+      <i data-lucide="facebook" class="w-6 h-6 text-accent"></i>
+      <a href="https://facebook.com/sanghyangspa" target="_blank" class="text-sm">
+        <strong>Facebook:</strong> Sang Hyang Spa Maison
+      </a>
+    </div>
+    <div class="bg-white dark:bg-gray-800 shadow rounded-lg p-6 flex items-center gap-4">
+      <i data-lucide="map-pin" class="w-6 h-6 text-accent"></i>
+      <p class="text-sm">
+        <strong>Area Layanan:</strong> Denpasar, Kuta, Seminyak, Canggu, Legian
+      </p>
+    </div>
+  </div>
+
+  <!-- Jam Layanan -->
+  <div class="bg-accent/10 dark:bg-gray-700 p-6 rounded-lg shadow text-sm mb-10">
+    <h2 class="text-lg font-semibold text-primary mb-2 flex items-center gap-2">
+      <i data-lucide="clock" class="w-5 h-5 text-primary"></i> Jam Layanan
+    </h2>
+    <ul class="ml-1 leading-relaxed">
+      <li>Senin – Jumat: 10.00 – 20.00 WITA</li>
+      <li>Sabtu – Minggu: 09.00 – 21.00 WITA</li>
+      <li>Hari Libur Nasional: Hubungi via WhatsApp</li>
+    </ul>
+  </div>
+
+  <!-- Info Tambahan -->
+  <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow text-sm leading-relaxed">
+    <h2 class="text-lg font-semibold text-primary mb-2 flex items-center gap-2">
+      <i data-lucide="info" class="w-5 h-5 text-primary"></i> Informasi Penting
+    </h2>
+    <p>
+      Untuk kenyamanan bersama, mohon lakukan reservasi minimal 2 jam sebelumnya. Terapis kami adalah profesional bersertifikat dan mengedepankan kebersihan serta privasi pelanggan.
+    </p>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700 py-6 text-center">
+  <p class="text-sm text-gray-600 dark:text-gray-400">&copy; 2025 Sang Hyang Spa Maison. All rights reserved.</p>
+</footer>
+
+<!-- Script -->
+<script>
+  lucide.createIcons();
+
+  // Toggle hamburger menu
+  document.getElementById("menu-btn")?.addEventListener("click", () => {
+    document.getElementById("mobile-menu")?.classList.toggle("hidden");
+  });
+
+  // Dark mode toggle + localStorage
+  function toggleDarkMode() {
+    const isDark = document.documentElement.classList.toggle("dark");
+    localStorage.setItem("theme", isDark ? "dark" : "light");
+  }
+
+  document.getElementById("dark-toggle")?.addEventListener("click", toggleDarkMode);
+  document.getElementById("dark-toggle-desktop")?.addEventListener("click", toggleDarkMode);
+
+  // Load saved theme
+  if (localStorage.getItem("theme") === "dark") {
+    document.documentElement.classList.add("dark");
+  }
+</script>
+</body>
+</html>

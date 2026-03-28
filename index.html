@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="U9Z1uRnzk5erW83gB_9q1-J4I-YzbGrhNc_c9BbkyYU" />
+  <title>Sang Hyang Spa Maison</title>
+  <link rel="icon" href="assets/img/logo web.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#7e5bef',
+            accent: '#c084fc',
+            ivory: '#fffdf6',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet" />
+</head>
+<body class="bg-white text-gray-800 dark:bg-gray-900 dark:text-white font-sans transition">
+
+<!-- Navbar -->
+<header class="bg-white dark:bg-gray-800 shadow sticky top-0 z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <a href="index.html" class="flex items-center gap-2">
+      <img src="img/logo web.png" alt="Logo" class="h-10 w-auto" />
+      <span class="text-xl font-semibold">Sang Hyang Spa Maison</span>
+    </a>
+    <div class="md:hidden flex items-center gap-3">
+      <button id="dark-toggle-mobile" class="text-primary"><i data-lucide="moon"></i></button>
+      <button id="menu-btn" class="text-primary"><i data-lucide="menu"></i></button>
+    </div>
+    <nav id="nav-menu" class="hidden md:flex gap-6 items-center text-sm">
+      <a href="index.html" class="text-primary font-semibold">Beranda</a>
+      <a href="layanan.html" class="hover:text-primary">Layanan</a>
+      <a href="tentang.html" class="hover:text-primary">Tentang</a>
+      <a href="kontak.html" class="hover:text-primary">Kontak</a>
+      <button id="dark-toggle-desktop" class="text-primary hidden md:block"><i data-lucide="moon"></i></button>
+    </nav>
+  </div>
+  <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+    <a href="index.html" class="block py-2 text-primary font-semibold">Beranda</a>
+    <a href="layanan.html" class="block py-2 hover:text-primary">Layanan</a>
+    <a href="tentang.html" class="block py-2 hover:text-primary">Tentang</a>
+    <a href="kontak.html" class="block py-2 hover:text-primary">Kontak</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="relative text-center py-20 px-6 bg-cover bg-center bg-[url(img/home_spa.jpeg)] dark:bg-gray-800 text-white" data-aos="fade-up">
+  <div class="bg-black/50 absolute inset-0"></div>
+  <div class="relative z-10">
+    <h1 class="text-4xl md:text-5xl font-serif font-bold mb-4">Spa Home Service Eksklusif di Bali</h1>
+    <p class="max-w-xl mx-auto text-lg">Menghadirkan ketenangan dan perawatan mewah langsung ke rumah Anda. Perpaduan spiritualitas Bali dan keanggunan Prancis.</p>
+  </div>
+</section>
+
+<!-- Cerita Kami -->
+<section class="max-w-5xl mx-auto px-4 py-16 flex flex-col md:flex-row items-center gap-8" data-aos="fade-up">
+  <div class="md:w-1/2">
+    <img src="img/spa.jpeg" alt="Cerita Kami" class="rounded-lg shadow" />
+  </div>
+  <div class="md:w-1/2">
+    <h2 class="text-2xl font-serif font-semibold text-primary mb-4">Cerita Kami</h2>
+    <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+      Setiap sentuhan kami adalah doa. Sang Hyang Spa Maison hadir bukan hanya untuk merilekskan tubuh, tapi juga menenangkan jiwa.
+      Melalui kombinasi teknik pijat tradisional dan aroma alami, kami menciptakan pengalaman menyeluruh yang menyentuh hati.
+    </p>
+  </div>
+</section>
+
+<!-- Keunggulan -->
+<section class="max-w-6xl mx-auto px-4 py-16" data-aos="fade-up">
+  <h2 class="text-2xl font-serif font-semibold text-center text-primary mb-10">Mengapa Memilih Kami?</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow text-center">
+      <img src="img/natural.jpeg" alt="Alami" class="w-full h-40 object-cover rounded mb-4" />
+      <i data-lucide="leaf" class="mx-auto mb-3 text-primary"></i>
+      <h3 class="font-semibold mb-2">Bahan Alami</h3>
+      <p class="text-sm text-gray-600 dark:text-gray-300">Kami hanya menggunakan minyak dan aromaterapi alami yang aman dan berkualitas.</p>
+    </div>
+    <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow text-center">
+      <img src="img/area.jpeg" alt="Area" class="w-full h-40 object-cover rounded mb-4" />
+      <i data-lucide="map-pin" class="mx-auto mb-3 text-primary"></i>
+      <h3 class="font-semibold mb-2">Area Denpasar & Canggu</h3>
+      <p class="text-sm text-gray-600 dark:text-gray-300">Kami melayani Denpasar, Kuta, Seminyak, Canggu, Legian. Booking lebih awal disarankan.</p>
+    </div>
+    <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow text-center">
+      <img src="img/terapis.jpeg" alt="Terapis" class="w-full h-40 object-cover rounded mb-4" />
+      <i data-lucide="smile" class="mx-auto mb-3 text-primary"></i>
+      <h3 class="font-semibold mb-2">Terapis Profesional</h3>
+      <p class="text-sm text-gray-600 dark:text-gray-300">Terapis kami berpengalaman dan terlatih dalam berbagai teknik spa.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Galeri Momen -->
+<section class="max-w-6xl mx-auto px-4 py-16" data-aos="fade-up">
+  <h2 class="text-2xl font-serif font-semibold text-primary text-center mb-8">Galeri Momen</h2>
+  <div class="grid md:grid-cols-3 gap-4">
+    <img src="img/spa1.jpeg" alt="Momen Spa" class="rounded-lg shadow-md object-cover w-full h-56" />
+    <img src="img/spa2.jpeg" alt="Momen Spa" class="rounded-lg shadow-md object-cover w-full h-56" />
+    <img src="img/spa8.jpeg" alt="Momen Spa" class="rounded-lg shadow-md object-cover w-full h-56" />
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700 py-6 text-center">
+  <p class="text-sm text-gray-600 dark:text-gray-400">&copy; 2025 Sang Hyang Spa Maison. All rights reserved.</p>
+</footer>
+
+<!-- Tombol Info Mengambang -->
+<button id="infoToggle" class="fixed bottom-6 right-6 z-50 bg-primary text-white p-3 rounded-full shadow-lg hover:bg-accent transition">
+  <i data-lucide="info" class="w-5 h-5"></i>
+</button>
+
+<!-- Panel Info (Tersembunyi Default) -->
+<div id="infoPanel" class="fixed bottom-20 right-6 z-50 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-lg p-4 w-72 hidden space-y-4 text-sm">
+  <!-- Cara Pemesanan -->
+  <div class="border-l-4 border-primary pl-3">
+    <h4 class="font-semibold text-primary mb-1">📋 Cara Pemesanan</h4>
+    <ol class="list-decimal list-inside text-gray-700 dark:text-gray-300">
+      <li><a href="layanan.html" class="underline text-primary">Buka halaman Layanan</a></li>
+      <li>Pilih durasi & lokasi</li>
+      <li>Booking via WhatsApp</li>
+      <li>Nikmati spa di rumah</li>
+    </ol>
+  </div>
+
+  <!-- Biaya Tambahan -->
+  <div class="border-l-4 border-yellow-400 pl-3">
+    <h4 class="font-semibold text-yellow-600 mb-1">🔔 Biaya Tambahan</h4>
+    <p class="text-gray-700 dark:text-gray-300">Terapi jam <strong>21.00+</strong> dikenakan biaya tambahan <strong>Rp100.000</strong>.</p>
+  </div>
+
+  <!-- Promo -->
+  <div class="border-l-4 border-green-400 pl-3">
+    <h4 class="font-semibold text-green-600 mb-1">🎁 Promo</h4>
+    <p class="text-gray-700 dark:text-gray-300">7x terapi/bulan = <strong>voucher diskon 15%</strong> menginap di salah satu <em>villa di area Canggu</em>.</p>
+  </div>
+</div>
+
+<script>
+  const toggleBtn = document.getElementById("infoToggle");
+  const panel = document.getElementById("infoPanel");
+
+  toggleBtn.addEventListener("click", () => {
+    panel.classList.toggle("hidden");
+  });
+</script>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  lucide.createIcons();
+  AOS.init();
+
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  menuBtn?.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+
+  function toggleDark() {
+    document.documentElement.classList.toggle('dark');
+    localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+  }
+  document.getElementById('dark-toggle-mobile')?.addEventListener('click', toggleDark);
+  document.getElementById('dark-toggle-desktop')?.addEventListener('click', toggleDark);
+
+  if (localStorage.getItem('theme') === 'dark') {
+    document.documentElement.classList.add('dark');
+  }
+</script>
+</body>
+</html>

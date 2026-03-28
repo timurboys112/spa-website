@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Layanan | Sang Hyang Spa Maison</title>
+  <link rel="icon" type="image/png" href="assets/img/logo web.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#7e5bef',
+            accent: '#c084fc',
+            ivory: '#fffdf6',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-white text-gray-800 dark:bg-gray-900 dark:text-white font-sans transition">
+
+<!-- Navbar -->
+<header class="bg-white dark:bg-gray-800 shadow sticky top-0 z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <a href="index.html" class="flex items-center gap-2">
+      <img src="img/logo web.png" alt="Logo" class="h-10 w-auto" />
+      <span class="text-xl font-semibold">Sang Hyang Spa Maison</span>
+    </a>
+    <div class="md:hidden flex items-center gap-3">
+      <button id="dark-toggle" class="text-primary"><i data-lucide="moon"></i></button>
+      <button id="menu-btn" class="text-primary"><i data-lucide="menu"></i></button>
+    </div>
+    <nav id="nav-menu" class="hidden md:flex gap-6 items-center text-sm">
+      <a href="index.html" class="hover:text-primary">Beranda</a>
+      <a href="layanan.html" class="text-primary font-semibold">Layanan</a>
+      <a href="tentang.html" class="hover:text-primary">Tentang</a>
+      <a href="kontak.html" class="hover:text-primary">Kontak</a>
+      <button id="dark-toggle-desktop" class="text-primary hidden md:block"><i data-lucide="moon"></i></button>
+    </nav>
+  </div>
+  <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+    <a href="index.html" class="block py-2 hover:text-primary">Beranda</a>
+    <a href="layanan.html" class="block py-2 text-primary font-semibold">Layanan</a>
+    <a href="tentang.html" class="block py-2 hover:text-primary">Tentang</a>
+    <a href="kontak.html" class="block py-2 hover:text-primary">Kontak</a>
+  </div>
+</header>
+
+<!-- Konten -->
+<main class="px-6 py-12">
+  <h1 class="text-3xl font-serif font-semibold text-center text-accent mb-6">Layanan Spa Kami</h1>
+
+  <!-- Filter -->
+  <div class="flex flex-wrap justify-center gap-3 mb-10">
+    <button onclick="filterKategori('all')" class="filter-btn px-4 py-2 rounded-full bg-primary text-white text-sm hover:bg-purple-600">Semua</button>
+    <button onclick="filterKategori('tradisional')" class="filter-btn px-4 py-2 rounded-full bg-white border dark:bg-gray-700 dark:text-white dark:border-gray-600 text-sm">Tradisional</button>
+    <button onclick="filterKategori('ibu')" class="filter-btn px-4 py-2 rounded-full bg-white border dark:bg-gray-700 dark:text-white dark:border-gray-600 text-sm">Ibu</button>
+    <button onclick="filterKategori('rambut')" class="filter-btn px-4 py-2 rounded-full bg-white border dark:bg-gray-700 dark:text-white dark:border-gray-600 text-sm">Rambut</button>
+  </div>
+
+  <!-- Daftar Layanan -->
+  <div class="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto" id="layanan-grid"></div>
+</main>
+
+<!-- Tombol Info Mengambang -->
+<button id="layananInfoBtn" class="fixed bottom-6 right-6 z-50 bg-primary text-white p-3 rounded-full shadow-lg hover:bg-accent transition">
+  <i data-lucide="info" class="w-5 h-5"></i>
+</button>
+
+<!-- Panel Info Tersembunyi -->
+<div id="layananInfoPanel" class="fixed bottom-20 right-6 z-50 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-lg p-4 w-72 hidden space-y-4 text-sm">
+  <!-- Biaya Tambahan -->
+  <div class="border-l-4 border-yellow-400 pl-3">
+    <h4 class="font-semibold text-yellow-600 mb-1">🔔 Catatan</h4>
+    <p class="text-gray-700 dark:text-gray-300">Terapi mulai jam <strong>21.00 ke atas</strong> dikenakan biaya tambahan <strong>IDR 100.000</strong>.</p>
+  </div>
+
+  <!-- Promo -->
+  <div class="border-l-4 border-green-400 pl-3">
+    <h4 class="font-semibold text-green-600 mb-1">🎁 Promo</h4>
+    <p class="text-gray-700 dark:text-gray-300">Minimal <strong>7x terapi</strong> dalam sebulan dapat <strong>voucher diskon 15%</strong> menginap di salah satu villa di area Canggu.</p>
+  </div>
+</div>
+
+<script>
+  const layananBtn = document.getElementById("layananInfoBtn");
+  const layananPanel = document.getElementById("layananInfoPanel");
+
+  layananBtn.addEventListener("click", () => {
+    layananPanel.classList.toggle("hidden");
+  });
+</script>
+
+<!-- Footer -->
+<footer class="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700 py-6 text-center">
+  <p class="text-sm text-gray-600 dark:text-gray-400">&copy; 2025 Sang Hyang Spa Maison. All rights reserved.</p>
+</footer>
+
+<!-- Script -->
+<script>
+  lucide.createIcons();
+
+const layananData = [
+  { kategori: 'tradisional', icon: 'leaf', title: 'Balinese Full Body Massage', desc: 'Pijatan khas Bali untuk relaksasi dan pelancaran sirkulasi darah.', price: 'Rp 200.000 / jam', favorit: true },
+  { kategori: 'tradisional', icon: 'droplet', title: 'Aromatherapy Massage', desc: 'Kombinasi pijatan lembut dan aroma esensial yang menenangkan.', price: 'Rp 210.000 / jam' },
+  { kategori: 'wajah', icon: 'sparkles', title: 'Facial Therapy', desc: 'Perawatan wajah untuk menyegarkan kulit dan mengangkat sel mati.', price: 'Rp 170.000 / jam' },
+  { kategori: 'tradisional', icon: 'hands', title: 'Reflexology', desc: 'Teknik pijat kaki yang menstimulasi titik refleksi organ tubuh.', price: 'Rp 150.000 / jam' },
+  { kategori: 'tradisional', icon: 'sun', title: 'Body Scrub & Lulur', desc: 'Eksfoliasi menyeluruh dengan bahan alami untuk kulit cerah.', price: 'Rp 180.000 / jam', favorit: true },
+  { kategori: 'pasangan', icon: 'heart', title: 'Couple Massage', desc: 'Relaksasi bersama pasangan untuk momen berkualitas dan romantis.', price: 'Rp 350.000 / jam', favorit: true },
+  { kategori: 'ibu', icon: 'lotus', title: 'Prenatal Massage', desc: 'Perawatan khusus ibu hamil untuk meredakan pegal dan ketegangan.', price: 'Rp 190.000 / jam' },
+  { kategori: 'ibu', icon: 'feather', title: 'Postnatal Massage', desc: 'Memulihkan tubuh ibu pasca melahirkan dengan teknik tradisional.', price: 'Rp 190.000 / jam' },
+  { kategori: 'tradisional', icon: 'candle', title: 'Hot Stone Massage', desc: 'Pelemasan otot menggunakan batu hangat untuk sirkulasi optimal.', price: 'Rp 220.000 / jam' },
+  { kategori: 'rambut', icon: 'scissors', title: 'Hair Spa', desc: 'Perawatan kulit kepala dan rambut dengan sentuhan lembut.', price: 'Rp 160.000 / jam' },
+  { kategori: 'tradisional', icon: 'user', title: 'Slimming Massage', desc: 'Pijat dengan fokus membentuk tubuh dan mengurangi lemak lokal.', price: 'Rp 210.000 / jam' }
+];
+
+  const grid = document.getElementById('layanan-grid');
+  layananData.forEach(data => {
+    const el = document.createElement('div');
+    el.className = 'card';
+    el.dataset.kategori = data.kategori;
+    el.innerHTML = `
+      <div class="bg-white dark:bg-gray-800 rounded-lg shadow p-4 flex flex-col gap-4 h-full layanan-item" data-kategori="${data.kategori}">
+  ${data.favorit ? `<span class="absolute top-2 right-2 text-xs bg-accent text-white px-2 py-1 rounded-full">Favorit</span>` : ""}
+  <div class="flex items-center gap-3">
+    <i data-lucide="${data.icon}" class="text-accent w-6 h-6"></i>
+    <h2 class="text-lg font-semibold">${data.title}</h2>
+  </div>
+  <p class="text-sm text-gray-700 dark:text-gray-300">${data.desc}</p>
+  <p class="text-sm font-medium text-primary">${data.price}</p>
+  <label class="text-sm mt-2">Pilih Durasi:</label>
+  <select class="text-sm p-2 rounded border dark:bg-gray-700 dark:border-gray-600 dark:text-white">
+    <option value="60 menit">60 menit</option>
+    <option value="90 menit">90 menit</option>
+    <option value="120 menit">120 menit</option>
+  </select>
+  <button onclick="bookLayanan('${data.title}')" class="mt-4 bg-primary text-white text-sm px-4 py-2 rounded-full hover:bg-purple-600 transition">
+    Booking Sekarang
+  </button>
+</div>
+    `;
+    grid.appendChild(el);
+  });
+
+  function bookLayanan(judul) {
+      const cards = document.querySelectorAll('.card');
+      for (let card of cards) {
+        if (card.querySelector('h2').textContent === judul) {
+          const durasi = card.querySelector('select').value;
+          
+          // Ganti nomor ke nomor WhatsApp kamu
+          const myPhoneNumber = "6287803415729";
+          
+          // Pesan dimodifikasi agar rekruter tahu ini adalah Portfolio Demo
+          const pesan = `Halo Anindya, saya melihat proyek Spa Maison di portfolio Anda. Saya tertarik dengan layanan *${judul}* durasi ${durasi}. (Demo Inquiries)`;
+          
+          window.open(`https://wa.me/${myPhoneNumber}?text=${encodeURIComponent(pesan)}`, '_blank');
+          break;
+        }
+      }
+    }
+
+  function filterKategori(kategori) {
+    document.querySelectorAll(".layanan-item").forEach(item => {
+      const isMatch = kategori === 'all' || item.dataset.kategori === kategori;
+      item.parentElement.style.display = isMatch ? 'block' : 'none';
+    });
+    document.querySelectorAll(".filter-btn").forEach(btn => btn.classList.remove("bg-primary", "text-white"));
+    event.target.classList.add("bg-primary", "text-white");
+  }
+
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  menuBtn?.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+
+  function toggleDarkMode() {
+    document.documentElement.classList.toggle('dark');
+    localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+  }
+
+  document.getElementById('dark-toggle')?.addEventListener('click', toggleDarkMode);
+  document.getElementById('dark-toggle-desktop')?.addEventListener('click', toggleDarkMode);
+
+  if (localStorage.getItem('theme') === 'dark') {
+    document.documentElement.classList.add('dark');
+  }
+
+  window.addEventListener('DOMContentLoaded', () => lucide.createIcons());
+</script>
+
+</body>
+</html>
